@@ -1,0 +1,4 @@
+
+# Arquivos compilados do Java
+bin/
+*.class
